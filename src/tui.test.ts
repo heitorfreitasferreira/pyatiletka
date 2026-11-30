@@ -190,7 +190,7 @@ describe('handleBind', () => {
         args: [],
         cwd: '/wt/marco-beta',
         title: 'nvim: Beta',
-        env: { TERM: 'xterm-256color' },
+        env: { TERM: 'xterm-256color', OPENCODE_SESSION_ID: 'ses_1' },
       },
     ]);
     expect(calls.dispatch).toEqual(['terminal.toggle']);

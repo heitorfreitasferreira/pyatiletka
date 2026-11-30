@@ -270,7 +270,7 @@ async function openNvim(
       args: [],
       cwd: directory,
       title: `${NVIM}: ${milestone}`,
-      env: { TERM: 'xterm-256color' },
+      env: { TERM: 'xterm-256color', OPENCODE_SESSION_ID: sessionID },
     });
   }
   await showTerminal(context, sessionID, directory);
