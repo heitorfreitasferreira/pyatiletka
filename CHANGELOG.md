@@ -22,6 +22,13 @@
 * `@opencode/plugin` entra como dependencia e fica external no bundle
 * `dist/cli.js`, o binario do servidor MCP e dos hooks, buildado com alvo node
 
+## [2.6.0](https://github.com/heitorfreitasferreira/pyatiletka/compare/v2.5.0...v2.6.0) (2026-11-30)
+
+
+### Features
+
+* passa o id da sessao ao terminal do nvim ([a1f1b7d](https://github.com/heitorfreitasferreira/pyatiletka/commit/a1f1b7dc58ccaeaf1419845ec755e62569ac5db9))
+
 ## [2.5.0](https://github.com/heitorfreitasferreira/pyatiletka/compare/v2.4.0...v2.5.0) (2026-11-25)
 
 
